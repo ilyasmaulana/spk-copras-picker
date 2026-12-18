@@ -1,0 +1,298 @@
+{
+  "kriteria": [
+    {
+      "kode": "C1",
+      "nama": "Rata-rata invoice per hari",
+      "satuan": "invoice/hari",
+      "jenis": "benefit",
+      "bobot": 0.25
+    },
+    {
+      "kode": "C2",
+      "nama": "Akurasi picking",
+      "satuan": "%",
+      "jenis": "benefit",
+      "bobot": 0.2
+    },
+    {
+      "kode": "C3",
+      "nama": "Persentase kehadiran",
+      "satuan": "%",
+      "jenis": "benefit",
+      "bobot": 0.15
+    },
+    {
+      "kode": "C4",
+      "nama": "Rata-rata waktu picking per invoice",
+      "satuan": "menit",
+      "jenis": "cost",
+      "bobot": 0.15
+    },
+    {
+      "kode": "C5",
+      "nama": "Jumlah keterlambatan",
+      "satuan": "kali/bulan",
+      "jenis": "cost",
+      "bobot": 0.1
+    },
+    {
+      "kode": "C6",
+      "nama": "Jumlah komplain pelanggan",
+      "satuan": "kali/bulan",
+      "jenis": "cost",
+      "bobot": 0.15
+    }
+  ],
+  "alternatif": [
+    {
+      "kode": "A1",
+      "nama": "Andi Saputra",
+      "C1": 104.9,
+      "C2": 98.5,
+      "C3": 96.15,
+      "C4": 4.32,
+      "C5": 1,
+      "C6": 4
+    },
+    {
+      "kode": "A2",
+      "nama": "Bayu Pratama",
+      "C1": 92.0,
+      "C2": 97.7,
+      "C3": 88.46,
+      "C4": 5.04,
+      "C5": 3,
+      "C6": 2
+    },
+    {
+      "kode": "A3",
+      "nama": "Citra Lestari",
+      "C1": 104.8,
+      "C2": 99.0,
+      "C3": 96.15,
+      "C4": 4.47,
+      "C5": 2,
+      "C6": 1
+    },
+    {
+      "kode": "A4",
+      "nama": "Dimas Ramadhan",
+      "C1": 94.4,
+      "C2": 97.9,
+      "C3": 96.15,
+      "C4": 4.21,
+      "C5": 1,
+      "C6": 0
+    },
+    {
+      "kode": "A5",
+      "nama": "Eka Wulandari",
+      "C1": 84.7,
+      "C2": 97.0,
+      "C3": 92.31,
+      "C4": 4.84,
+      "C5": 0,
+      "C6": 4
+    },
+    {
+      "kode": "A6",
+      "nama": "Fajar Nugroho",
+      "C1": 86.8,
+      "C2": 97.4,
+      "C3": 88.46,
+      "C4": 4.16,
+      "C5": 4,
+      "C6": 2
+    },
+    {
+      "kode": "A7",
+      "nama": "Gilang Permana",
+      "C1": 83.9,
+      "C2": 97.8,
+      "C3": 96.15,
+      "C4": 4.83,
+      "C5": 1,
+      "C6": 3
+    },
+    {
+      "kode": "A8",
+      "nama": "Hendra Wijaya",
+      "C1": 88.6,
+      "C2": 98.2,
+      "C3": 100.0,
+      "C4": 5.23,
+      "C5": 3,
+      "C6": 2
+    },
+    {
+      "kode": "A9",
+      "nama": "Intan Permatasari",
+      "C1": 101.6,
+      "C2": 99.0,
+      "C3": 100.0,
+      "C4": 4.07,
+      "C5": 2,
+      "C6": 1
+    },
+    {
+      "kode": "A10",
+      "nama": "Joko Susanto",
+      "C1": 86.4,
+      "C2": 97.5,
+      "C3": 100.0,
+      "C4": 4.7,
+      "C5": 1,
+      "C6": 4
+    },
+    {
+      "kode": "A11",
+      "nama": "Kevin Alamsyah",
+      "C1": 87.3,
+      "C2": 97.1,
+      "C3": 88.46,
+      "C4": 4.85,
+      "C5": 2,
+      "C6": 3
+    },
+    {
+      "kode": "A12",
+      "nama": "Lina Marlina",
+      "C1": 91.4,
+      "C2": 98.1,
+      "C3": 100.0,
+      "C4": 4.98,
+      "C5": 2,
+      "C6": 1
+    },
+    {
+      "kode": "A13",
+      "nama": "Rizal Hakim",
+      "C1": 101.7,
+      "C2": 99.6,
+      "C3": 100.0,
+      "C4": 4.43,
+      "C5": 0,
+      "C6": 3
+    },
+    {
+      "kode": "A14",
+      "nama": "Nanda Putri",
+      "C1": 91.4,
+      "C2": 97.9,
+      "C3": 88.46,
+      "C4": 5.12,
+      "C5": 3,
+      "C6": 2
+    },
+    {
+      "kode": "A15",
+      "nama": "Oki Setiawan",
+      "C1": 90.2,
+      "C2": 98.2,
+      "C3": 96.15,
+      "C4": 4.41,
+      "C5": 1,
+      "C6": 3
+    },
+    {
+      "kode": "A16",
+      "nama": "Putra Mahendra",
+      "C1": 84.2,
+      "C2": 97.8,
+      "C3": 88.46,
+      "C4": 5.04,
+      "C5": 2,
+      "C6": 4
+    },
+    {
+      "kode": "A17",
+      "nama": "Qori Aulia",
+      "C1": 82.9,
+      "C2": 97.0,
+      "C3": 92.31,
+      "C4": 5.37,
+      "C5": 2,
+      "C6": 5
+    },
+    {
+      "kode": "A18",
+      "nama": "Rendi Firmansyah",
+      "C1": 84.0,
+      "C2": 98.4,
+      "C3": 96.15,
+      "C4": 4.49,
+      "C5": 0,
+      "C6": 3
+    },
+    {
+      "kode": "A19",
+      "nama": "Sinta Ayuningtyas",
+      "C1": 92.9,
+      "C2": 98.2,
+      "C3": 96.15,
+      "C4": 4.49,
+      "C5": 1,
+      "C6": 1
+    },
+    {
+      "kode": "A20",
+      "nama": "Taufik Hidayat",
+      "C1": 108.3,
+      "C2": 98.6,
+      "C3": 96.15,
+      "C4": 4.35,
+      "C5": 1,
+      "C6": 0
+    },
+    {
+      "kode": "A21",
+      "nama": "Umar Faruq",
+      "C1": 103.4,
+      "C2": 98.5,
+      "C3": 96.15,
+      "C4": 4.61,
+      "C5": 0,
+      "C6": 3
+    },
+    {
+      "kode": "A22",
+      "nama": "Vina Oktaviani",
+      "C1": 91.7,
+      "C2": 97.9,
+      "C3": 96.15,
+      "C4": 3.87,
+      "C5": 1,
+      "C6": 3
+    },
+    {
+      "kode": "A23",
+      "nama": "Wahyu Kurniawan",
+      "C1": 90.5,
+      "C2": 96.9,
+      "C3": 88.46,
+      "C4": 4.88,
+      "C5": 5,
+      "C6": 4
+    },
+    {
+      "kode": "A24",
+      "nama": "Yusuf Maulana",
+      "C1": 102.4,
+      "C2": 97.3,
+      "C3": 88.46,
+      "C4": 4.4,
+      "C5": 3,
+      "C6": 2
+    },
+    {
+      "kode": "A25",
+      "nama": "Zahra Amelia",
+      "C1": 99.3,
+      "C2": 98.6,
+      "C3": 100.0,
+      "C4": 4.93,
+      "C5": 0,
+      "C6": 1
+    }
+  ]
+}
